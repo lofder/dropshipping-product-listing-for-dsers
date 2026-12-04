@@ -10,7 +10,7 @@
     {
       "name": "dropshipping-product-listing-for-dsers",
       "description": "Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, rewrite titles and descriptions, clean up variants, images, and prices, then push them to Shopify, Wix, and your other stores.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "source": "./",
       "author": {
         "name": "lofder",
