@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-product-listing-for-dsers",
+  "description": "Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, with clean titles, descriptions, variants, images, and prices, then publish them to Shopify, Wix, and your other stores.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-product-listing-for-dsers",
+      "description": "Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, with clean titles, descriptions, variants, images, and prices, then publish them to Shopify, Wix, and your other stores.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-product-listing-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-product-listing-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "dropshipping-product-listing",
+        "product-listing",
+        "listing",
+        "import-list",
+        "product-import",
+        "publish-products",
+        "product-description",
+        "product-titles",
+        "product-variants",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "aliexpress-to-shopify",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
