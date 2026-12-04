@@ -1,8 +1,8 @@
 {
   "name": "dropshipping-product-listing-for-dsers",
   "displayName": "Dropshipping Product Listing for DSers",
-  "version": "0.1.0",
-  "description": "Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, with clean titles, descriptions, variants, images, and prices, then publish them to Shopify, Wix, and your other stores.",
+  "version": "0.1.1",
+  "description": "Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, rewrite titles and descriptions, clean up variants, images, and prices, then push them to Shopify, Wix, and your other stores.",
   "author": {
     "name": "lofder",
     "url": "https://github.com/lofder"
@@ -19,10 +19,12 @@
     "dropshipping-product-listing",
     "product-listing",
     "listing",
+    "listing-tool",
     "import-list",
     "product-import",
     "publish-products",
     "product-description",
+    "product-description-writer",
     "product-titles",
     "product-variants",
     "aliexpress",

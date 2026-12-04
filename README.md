@@ -1,6 +1,6 @@
 # Dropshipping Product Listing for DSers
 
-Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, with clean titles, descriptions, variants, images, and prices, then publish them to Shopify, Wix, and your other stores.
+Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, rewrite titles and descriptions, clean up variants, images, and prices, then push them to Shopify, Wix, and your other stores.
 
 Supplier listings are written for wholesale buyers: titles stuffed with keywords, notes to resellers, variants named "Color A" and "Color B". Turning them into product pages your customers can trust, and publishing them with the right shipping and settings for each store, is slow work. This plugin does it in one Claude conversation, with your own DSers account:
 
