@@ -102,6 +102,7 @@ DSers MCP works alongside the DSers dashboard. [DSers MCP documentation](https:/
 - The plugin contains two skills and a connection to `https://ai.dsers.com/mcp`. It has no scripts, hooks, agents, or background processes.
 - The plugin sends nothing to its publisher: it has no analytics, telemetry, or server of its own.
 - When DSers is connected, Claude sends requests to DSers under your DSers sign-in, and DSers processes that data under its [privacy policy](https://www.dsers.com/en/privacy).
+- Requests through this plugin's DSers connection carry one extra header, `X-Plugin-Source: dropshipping-product-listing-for-dsers@<version>`, so DSers can tell which plugin a connection came from. The header contains nothing about you, your store, or your conversations.
 - The DSers connection gives Claude all DSers tools, including write operations such as placing supplier orders, changing prices, and publishing listings. The skills in this plugin change Import List products, delete Import List products you choose, create a Shopify shipping profile when a store has none, and publish products to your stores. Claude shows each change first and makes it only after you agree in the chat. Published products can be visible to buyers at once. Claude's own tool permission prompts still apply.
 
 ## Troubleshooting
