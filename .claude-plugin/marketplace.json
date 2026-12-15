@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "dropshipping-product-listing-for-dsers",
-  "description": "Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, rewrite titles and descriptions, clean up variants, images, and prices, then push them to Shopify, Wix, and your other stores.",
+  "description": "Turn AliExpress and other supplier products in your DSers Import List into store-ready dropshipping listings, rewrite titles and descriptions, clean up variants, images, and prices, then push them to Shopify, Wix, and your other stores.",
   "owner": {
     "name": "lofder",
     "url": "https://github.com/lofder"
@@ -9,8 +9,8 @@
   "plugins": [
     {
       "name": "dropshipping-product-listing-for-dsers",
-      "description": "Dropshipping product listing with DSers: turn AliExpress and other supplier products in your DSers Import List into store-ready listings, rewrite titles and descriptions, clean up variants, images, and prices, then push them to Shopify, Wix, and your other stores.",
-      "version": "0.1.11",
+      "description": "Turn AliExpress and other supplier products in your DSers Import List into store-ready dropshipping listings, rewrite titles and descriptions, clean up variants, images, and prices, then push them to Shopify, Wix, and your other stores.",
+      "version": "0.1.12",
       "source": "./",
       "author": {
         "name": "lofder",
