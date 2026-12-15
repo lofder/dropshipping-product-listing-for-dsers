@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.10"
+  version: "0.1.11"
 ---
 
 # Listing editing
@@ -18,7 +18,7 @@ Supplier listings are written for wholesale buyers: stuffed titles, notes to res
 - Each tool's description gives its inputs, limits, and confirmation rules. Follow it; this skill adds the order of steps and what to show the user.
 - Report only what DSers tools returned in this conversation. Label anything you estimate or calculate. Never invent an ID, price, stock level, status, or result.
 - Before any change in DSers or in a store, show exactly what will change and wait for the user to agree in the chat. An app permission prompt is not that agreement.
-- Reading changes nothing and needs no agreement. Finish the reads a task needs before you ask the user anything, then ask everything at once.
+- Reading changes nothing, so make the reads a task needs without asking. Then ask for every decision the user has to make in one reply, with the options you found and the one you recommend. If a preview has open points, show it with those points marked instead of waiting for answers.
 - Send each change once. If the outcome is unclear, read the current state again instead of resending.
 - The user works in Claude, not in DSers. Never say you opened a page or clicked anything; give a link when the user has to finish a step in DSers.
 
@@ -37,13 +37,6 @@ Supplier listings are written for wholesale buyers: stuffed titles, notes to res
 ## Workflows
 
 ### Clean up one product
-
-Cleaning up a product
-- [ ] 1. Read the product, with its description
-- [ ] 2. Collect facts and flag gaps
-- [ ] 3. Draft the new title, description, variants
-- [ ] 4. Preview before and after, get agreement
-- [ ] 5. Save, then read it back
 
 1. `DSers:get_pre_publish_product` with the description included.
 2. List the product facts from the supplier text and images. Ask the user about anything a claim would need that the facts do not show.
@@ -89,7 +82,7 @@ These tools edit only the Import List. For a published product, give the new tex
 
 ## Guardrails
 
-- Never add a material, measurement, certification, or claim the facts do not support. This includes qualities and effects the supplier does not state, such as "lightweight", "breathable", "comfortable", "durable", or "keeps you cool": leave them out or ask the user.
+- Write only what the supplier facts or the user state. A material, measurement, certification, quality, or effect they do not state is a claim the seller cannot back up, even when it sounds harmless: leave it out or ask the user.
 - Do not translate on save; DSers saves the text you give it. When the user wants another language, write the translation and save that.
 - Show each title and description exactly as it will be saved.
 

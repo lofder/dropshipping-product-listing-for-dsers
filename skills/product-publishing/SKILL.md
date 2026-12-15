@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.10"
+  version: "0.1.11"
 ---
 
 # Product publishing
@@ -18,7 +18,7 @@ Take finished products from the Import List to the store, with the settings the 
 - Each tool's description gives its inputs, limits, and confirmation rules. Follow it; this skill adds the order of steps and what to show the user.
 - Report only what DSers tools returned in this conversation. Label anything you estimate or calculate. Never invent an ID, price, stock level, status, or result.
 - Before any change in DSers or in a store, show exactly what will change and wait for the user to agree in the chat. An app permission prompt is not that agreement.
-- Reading changes nothing and needs no agreement. Finish the reads a task needs before you ask the user anything, then ask everything at once.
+- Reading changes nothing, so make the reads a task needs without asking. Then ask for every decision the user has to make in one reply, with the options you found and the one you recommend. If a preview has open points, show it with those points marked instead of waiting for answers.
 - Send each change once. If the outcome is unclear, read the current state again instead of resending.
 - The user works in Claude, not in DSers. Never say you opened a page or clicked anything; give a link when the user has to finish a step in DSers.
 
@@ -36,20 +36,11 @@ Take finished products from the Import List to the store, with the settings the 
 
 ## Workflow
 
-Publishing
-- [ ] 1. Choose products and stores
-- [ ] 2. Check products are ready
-- [ ] 3. Shopify shipping profile
-- [ ] 4. Shipping method per product and store
-- [ ] 5. Publish settings
-- [ ] 6. Preview and get agreement
-- [ ] 7. Publish and report every pair
-
 1. **Choose.** Products from `DSers:list_pre_publish_products`, by name or filter; stores from `DSers:list_stores`. Leave out stores whose status is not available and say why. All products in one publish go to the same stores; split the request when products go to different stores.
 2. **Ready?** For each product, check with `DSers:get_pre_publish_product`: a cleaned-up title (no supplier keyword stuffing), a price on every variant, the variants the seller wants, and stock. List the problems and offer to fix them with the listing-editing skill first. Offer a review of collections, tags, and category; skip it if the user does not want it.
 3. **Shopify shipping profile.** Each Shopify store needs one of its shipping profiles and a location from `DSers:list_stores`. If there are several, ask which one. If the store has none, offer to create one: get the store's countries and currency with `DSers:list_shopify_shipping_zones`, agree the countries, rate name, and flat rate with the user, create it with `DSers:create_shopify_shipping_profile`, then read `DSers:list_stores` again for the new IDs.
 4. **Shipping method.** Call `DSers:get_push_shipping_recommendation` once for all the product-store pairs. For each pair with options, show them and let the user pick one or keep the default. Use a choice only for the pair it was made for; a pair with no options publishes with the default.
-5. **Publish settings.** Read the store's defaults from `DSers:list_stores` and set each setting from them unless the user chose otherwise; a setting left out of the publish call does not follow the store ([references/publish-settings.md](references/publish-settings.md)). Do not ask about each one; show them in the preview, and point out the ones that matter most if the user has not said: live or draft, visible in the online store, and automatic stock and price updates.
+5. **Publish settings.** Read the store's defaults from `DSers:list_stores` and set each setting from them unless the user chose otherwise; a setting left out of the publish call does not follow the store ([references/publish-settings.md](references/publish-settings.md)). Show them in the preview, and point out the ones that matter most if the user has not said: live or draft, visible in the online store, and automatic stock and price updates.
 6. **Preview.** One table: product, store, platform, live or draft, visible or not, shipping profile and location (Shopify), shipping method options, and the main settings in plain words. Below it, list the product problems from step 2 and every choice the user can make. Get agreement, or the changes the user wants.
 7. **Publish.** Call `DSers:publish_products_to_stores` once for the agreed pairs, with every setting shown in the preview. If DSers blocks it before starting, nothing was published: explain each reason and fix it. Otherwise follow the task with `DSers:get_job_status` until it ends, and report each pair: published, failed with the reason, or unknown. Never publish the same pair again because its status is unclear; check the store's products first.
 
